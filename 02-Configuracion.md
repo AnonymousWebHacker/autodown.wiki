@@ -1,4 +1,3 @@
-Configuracion
 Todas las configuracione estan en el archivo `autodown.conf`
 
 Mejoras:
