@@ -1,17 +1,14 @@
 Welcome to the autodown wiki!
 
-# autodown
+# Instalar de forma automatica
 Servicio de  automatizacion para autodescargar actualizaciones de antivirus Segurmatica y Nod32 en Cuba.
 
-
-## Como instalar el servicio
 ```
 wget https://raw.githubusercontent.com/AnonymousWebHacker/autodown/main/autodown_installer -O /tmp/autodown_installer.sh && sudo sh /tmp/autodown_installer.sh
 ```
-
 Simplemente modifique su configuracion y corra el servicio.
 
-## Como funciona de forma manual?
+# Instalar de forma manual?
 Descargue los fichero a la ruta `/opt/autodown`
 Copie el autdown.service para `/etc/systemd/system/autodown.service`
 
