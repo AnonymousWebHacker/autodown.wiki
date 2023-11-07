@@ -1,3 +1,5 @@
+Insltaccion de autodown puede ser de forma manual o automatica
+
 # Instalar de forma automatica
 
 ```
