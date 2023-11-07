@@ -12,11 +12,14 @@ cd /opt/
 git clone https://github.com/AnonymousWebHacker/autodown.git
 cd /opt/autodown
 ```
+
+## Correr como servicio
 Luego de editar su configuracion ejecute el servicio.
 Tiene que copiar autdown.service para `/etc/systemd/system/autodown.service`
 ```
 cp autodown.service /etc/systemd/system/autodown.service
 ```
+## Comando de servicio
 Habilitar/Correr/Parar el servicio primera vez
 ```
 systemctl enable autodown
