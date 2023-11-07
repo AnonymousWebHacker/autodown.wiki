@@ -29,7 +29,7 @@ d http://url/nod32/update.zip
 * Si quiere dejar de descargar una URL simplemente comenta con #.
 * Las opciones `d` o `s` es para espesificar si quiere la descarga semanal o diaria.
 
-## Por agregar en la configiracion
+## Por agregar en la configuracion
 Por el momento estas configuraciones estan en el script primario, mas adelnate se pasaran a esta configuracion
 ```
     tmp_dir="/opt/autodown/tmp" #Ruta de Descarga temporal
