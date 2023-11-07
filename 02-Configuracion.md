@@ -8,14 +8,14 @@ Mejoras:
 
 
 
-### Notificar por Telegram
+## Notificar por Telegram
 Modifica el token para Telegram y URLs de descargas
 ```
 # Telegram KEY API Config
 telegram_api_token="token_here"
 telegram_chat_id="@channel"
 ```
-### Modificar las URL
+## Modificar las URL
 Debe especificar la URL de descargas en el archivo de configuracion `autodown.conf`
 Ejemplo de sintaxis:
 ```
