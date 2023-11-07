@@ -1,7 +1,4 @@
-Welcome to the autodown wiki!
-
 # Instalar de forma automatica
-Servicio de  automatizacion para autodescargar actualizaciones de antivirus Segurmatica y Nod32 en Cuba.
 
 ```
 wget https://raw.githubusercontent.com/AnonymousWebHacker/autodown/main/autodown_installer -O /tmp/autodown_installer.sh && sudo sh /tmp/autodown_installer.sh
@@ -10,30 +7,17 @@ Simplemente modifique su configuracion y corra el servicio.
 
 # Instalar de forma manual?
 Descargue los fichero a la ruta `/opt/autodown`
-Copie el autdown.service para `/etc/systemd/system/autodown.service`
-
-## Ayuda en Configuracion
-`autodown.conf`
-Puede notificar por Telegram sus actualizaciones.
-
-Modifica el token para Telegram y URLs de descargas
-### Notificar telegram
 ```
-# Telegram KEY API Config
-telegram_api_token="token_here"
-telegram_chat_id="@channel"
+cd /opt/
+git clone https://github.com/AnonymousWebHacker/autodown.git
+cd /opt/autodown
 ```
-Modifica las URL de descargas
+Luego de editar su configuracion ejecute el servicio.
+Tiene que copiar autdown.service para `/etc/systemd/system/autodown.service`
 ```
-# Lista de URLS a decargar
-# d -- diariamentes
-# s -- semanal
-#d http://antivirus.uij.edu.cu/nod32/nod32.zip
-d https://url/segurmatica/update.zip
-d http://url/nod32/update.zip
+cp autodown.service /etc/systemd/system/autodown.service
 ```
-
-## Habilitar/Correr/Parar el servicio primera vez
+Habilitar/Correr/Parar el servicio primera vez
 ```
 systemctl enable autodown
 systemctl start autodown
