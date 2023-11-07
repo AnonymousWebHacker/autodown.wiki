@@ -17,6 +17,7 @@ Copie el autdown.service para `/etc/systemd/system/autodown.service`
 Puede notificar por Telegram sus actualizaciones.
 
 Modifica el token para Telegram y URLs de descargas
+### Notificar telegram
 ```
 # Telegram KEY API Config
 telegram_api_token="token_here"
